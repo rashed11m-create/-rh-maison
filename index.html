@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RH MAISON | Luxury Coffee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eee8dc;
+    color: #30271f;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* INTRO */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: #17130f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: introExit 1.2s ease 5s forwards;
+}
+
+.intro h1 {
+    color: #e8dcc5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 12vw, 100px);
+    letter-spacing: 13px;
+    animation: reveal 2s ease;
+}
+
+.intro p {
+    color: #c5aa80;
+    font-size: 10px;
+    letter-spacing: 7px;
+    margin-top: 15px;
+    animation: reveal 2.5s ease;
+}
+
+.intro-line {
+    width: 0;
+    height: 1px;
+    background: #c5aa80;
+    margin-top: 30px;
+    animation: line 2s ease 1s forwards;
+}
+
+@keyframes reveal {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes line {
+    to {width: 150px;}
+}
+
+@keyframes introExit {
+    to {opacity: 0; visibility: hidden;}
+}
+
+/* NAVBAR */
+
+nav {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: #eee8dc;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+nav a {
+    color: #30271f;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* HERO */
+
+.hero {
+    height: 85vh;
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background:
+    linear-gradient(#0005,#0006),
+    url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=90')
+    center/cover;
+    animation: zoom 15s infinite alternate;
+}
+
+@keyframes zoom {
+    from {background-size: 100%;}
+    to {background-size: 110%;}
+}
+
+.hero-content {
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 9vw, 100px);
+    font-weight: 300;
+    letter-spacing: 8px;
+}
+
+.hero p {
+    font-size: 11px;
+    letter-spacing: 6px;
+    margin: 25px 0 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 17px 40px;
+    border: 1px solid #d9c4a0;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 4px;
+    transition: .4s;
+}
+
+.btn:hover {
+    background: #d9c4a0;
+    color: #17130f;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.subtitle {
+    color: #a68a61;
+    letter-spacing: 5px;
+    font-size: 10px;
+}
+
+.about h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 400;
+    margin: 25px 0;
+}
+
+.about p {
+    max-width: 550px;
+    margin: auto;
+    line-height: 2;
+    font-size: 12px;
+    color: #766d61;
+}
+
+/* COLLECTION */
+
+.collection {
+    padding: 70px 8%;
+    background: #e4dccf;
+    text-align: center;
+}
+
+.collection h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    margin: 20px 0 55px;
+    font-weight: 400;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.card {
+    text-align: left;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    transition: transform .8s;
+}
+
+.card:hover img {
+    transform: scale(1.06);
+}
+
+.card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    margin-top: 20px;
+    font-weight: 400;
+}
+
+.card p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    color: #87765f;
+}
+
+/* FOOTER */
+
+footer {
+    background: #17130f;
+    color: #e8dcc5;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+footer h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    letter-spacing: 7px;
+}
+
+footer p {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+    color: #b9a78c;
+}
+
+@media(max-width:700px) {
+    nav {padding: 0 5%; height: 75px;}
+    .logo {font-size: 23px;}
+    .products {grid-template-columns: 1fr;}
+    .card img {height: 330px;}
+    .hero {height: 75vh;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="intro">
+    <h1>RH MAISON</h1>
+    <p>THE ART OF COFFEE</p>
+    <div class="intro-line"></div>
+</div>
+
+<nav>
+    <div class="logo">RH MAISON</div>
+    <a href="#collection">COLLECTION</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Beyond Coffee.</h2>
+        <p>A DIFFERENT KIND OF EXPERIENCE</p>
+        <a href="#collection" class="btn">DISCOVER OUR WORLD</a>
+    </div>
+</section>
+
+<section class="about">
+    <span class="subtitle">OUR PHILOSOPHY</span>
+    <h2>More Than A Coffee.</h2>
+    <p>
+        A world of exceptional taste, carefully selected
+        ingredients and unforgettable moments.
+        Welcome to RH MAISON.
+    </p>
+</section>
+
+<section class="collection" id="collection">
+    <span class="subtitle">OUR SIGNATURE COLLECTION</span>
+    <h2>Crafted To Perfection.</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85">
+            <h3>Spanish Latte</h3>
+            <p>RICH · SMOOTH · SIGNATURE</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85">
+            <h3>Espresso</h3>
+            <p>BOLD · INTENSE · ELEGANT</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85">
+            <h3>V60 Collection</h3>
+            <p>PURE · DELICATE · BALANCED</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>RH MAISON</h2>
+    <p>THE ART OF COFFEE · EST. 2026</p>
+</footer>
+
+</body>
+</html>
